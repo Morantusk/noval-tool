@@ -1,0 +1,9 @@
+.idea
+.vscode
+file
+*.pyc
+*.log
+*.spec
+dist
+build
+infrastructure
